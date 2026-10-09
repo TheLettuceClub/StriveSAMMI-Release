@@ -1,8 +1,6 @@
 # StriveSAMMI-Release
 Releases of the Strive x SAMMI live content mod
 
-# **!!! Mod is currently on hiatus due to school projects. Do not assume recent builds will work fully! Development will return in January 2026. !!!**
-
 #### Abstract:
 SAMMI support in Guilty Gear Strive. Essentially allows exporting the game state at any instant to drive the SAMMI streaming automation software. This in turn can drive dynamic OBS overlays with data directly from the game as it happens!
 
